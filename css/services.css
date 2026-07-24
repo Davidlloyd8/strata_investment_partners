@@ -78,6 +78,10 @@
   color: white;
   padding: 20px;
 }
+.service_section {
+  background-color: lightgray;
+  padding: 20px;
+}
 
 /* Media Query */
 @media screen and (max-width: 991px) {
