@@ -72,6 +72,10 @@
   color: white;
   border: none;
 }
+.vision_section {
+    background-color: lightgray;
+    padding: 20px;
+}
 /* Media Query */
 @media screen and (max-width: 768px) {
   .reverse-order-img {
