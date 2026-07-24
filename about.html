@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strata Investment Partners | About Us</title>
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/about.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div class="navbarContainer"></div>
+
+    <!--hero section-->
+    <section class="hero-section">
+      <div class="hero-content">
+        <!-- small badge -->
+        <img src="images/Line 7.png" alt="" class="img-fluid" />
+        <span class="small">Strata Investment Partners</span>
+        <img src="images/Line 8.png" alt="" class="img-fluid" />
+
+        <!-- heading -->
+        <hgroup>
+          <h1 class="hero-title mt-5">Investment</h1>
+          <h1 class="hero-title">With</h1>
+          <h1 class="hero-title">Intention</h1>
+        </hgroup>
+
+        <!-- paragraph -->
+        <p class="hero-text">
+          Strata Investment Partners is an investment advisory and investment
+          management firm focused on identifying, evaluating, structuring and
+          managing investment opportunities.
+        </p>
+
+        <!-- buttons -->
+        <div class="d-flex btn-group-custom mt-4">
+          <a
+            href="services.html"
+            class="btn btn-primary-custom me-2"
+            style="text-decoration: none; color: white"
+            >Explore our services</a
+          >
+          <a
+            href="contact.html"
+            class="btn btn-outline-custom btn-primary-custom"
+            style="text-decoration: none; color: white"
+            >Start a Conversation</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <div class="container mt-5">
+      <div class="row mt-5 mb-5">
+        <div class="col-lg-4 mb-4">
+          <img src="images/Line 7.png" alt="" class="img-fluid" />
+          <span>OUR STORY</span>
+          <img src="images/Line 8.png" alt="" class="img-fluid" />
+          <h2 class="fw-bold mt-3">
+            The investment landscape is filled with opportunities.
+          </h2>
+        </div>
+        <div class="col-lg-1"></div>
+        <div class="col-lg-7 mt-3 mb-5">
+          <p>
+            However, not every opportunity is properly understood. Not every
+            opportunity is properly structured. And not every investment
+            decision is supported by the right strategy.
+          </p>
+          <p>Strata Investment Partners was established to bridge this gap.</p>
+          <p>
+            We help our clients navigate complex investment decisions by
+            bringing together commercial insight, investment strategy and
+            structured execution.
+          </p>
+          <p>
+            Our work is focused on helping capital move intelligently towards
+            opportunity.
+          </p>
+        </div>
+      </div>
+      <div class="row reverse-order-img">
+        <div class="col-lg-4">
+          <img
+            src="images/capital.jpg"
+            alt=""
+            class="img-fluid rounded"
+            style="height: 300px; width: 100%"
+          />
+        </div>
+        <div class="col-lg-1"></div>
+        <div class="col-lg-7 mb-3">
+          <div class="mb-3 pt-5">
+            <img src="images/Line 7.png" alt="" class="img-fluid" />
+            <span>OUR MISSION</span>
+            <img src="images/Line 8.png" alt="" class="img-fluid" />
+          </div>
+          <h3 class="fw-bold">OUR MISSION</h3>
+          <p class="mb-5">
+            To create clarity, structure and strategic pathways for capital to
+            generate sustainable value.
+          </p>
+          <a
+            href="contact.html"
+            class="btn btn-primary-custom me-2"
+            style="text-decoration: none; color: white"
+            >Start a conversation</a
+          >
+        </div>
+      </div>
+    </div>
+    <section class="mt-5 mb-5">
+      <img src="images/Frame 2147229412.png" alt="" class="img-fluid" />
+    </section>
+    <div class="container mt-5">
+      <div class="row">
+        <div class="col-lg-7 mb-3">
+          <img src="images/Line 7.png" alt="" class="img-fluid" />
+          <span>OUR VISION</span>
+          <img src="images/Line 8.png" alt="" class="img-fluid" />
+          <h3 class="fw-bold">OUR VISION</h3>
+          <p class="mb-5">
+            To become a trusted investment partner for individuals, businesses
+            and institutions seeking to build, preserve and grow long-term
+            value.
+          </p>
+          <a
+            href="contact.html"
+            class="btn btn-primary-custom me-2"
+            style="text-decoration: none; color: white"
+            >Start a conversation</a
+          >
+        </div>
+        <div class="col-lg-1"></div>
+        <div class="col-lg-4">
+          <img
+            src="images/project_financing.jpg"
+            alt=""
+            class="img-fluid rounded"
+            style="height: 300px; width: 100%"
+          />
+        </div>
+      </div>
+    </div>
+    <!-- Footer -->
+    <div class="footerContainer"></div>
+
+    <script>
+      fetch("navbar.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.querySelector(".navbarContainer").innerHTML = data;
+        });
+    </script>
+    <script>
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.querySelector(".footerContainer").innerHTML = data;
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
