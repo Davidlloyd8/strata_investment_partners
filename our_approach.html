@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strata Investment Partners | Our Approach</title>
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/our_approach.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <div class="navbarContainer"></div>
+
+    <!--hero section-->
+    <section class="hero-section">
+      <div class="hero-content">
+        <!-- small badge -->
+        <img src="images/Line 7.png" alt="" class="img-fluid" />
+        <span class="small">Our Approach</span>
+        <img src="images/Line 8.png" alt="" class="img-fluid" />
+
+        <!-- heading -->
+        <hgroup>
+          <h1 class="hero-title mt-5">From</h1>
+          <h1 class="hero-title">Opportunity</h1>
+          <h1 class="hero-title">To Outcome</h1>
+        </hgroup>
+
+        <!-- paragraph -->
+        <p class="hero-text">
+          We take a structured approach to every investment mandate.
+        </p>
+
+        <!-- buttons -->
+        <div class="d-flex btn-group-custom mt-4">
+          <a
+            href="services.html"
+            class="btn btn-primary-custom me-2"
+            style="text-decoration: none; color: white"
+            >Explore our services</a
+          >
+          <a
+            href="contact.html"
+            class="btn btn-outline-custom btn-primary-custom"
+            style="text-decoration: none; color: white"
+            >Start a Conversation</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Our approach -->
+    <section class="approach">
+      <div class="container">
+        <div class="row mt-5 mb-5">
+          <div class="col-lg-4">
+            <img src="images/Line 7.png" alt="" class="img-fluid" />
+            <span class="small">Principles</span>
+            <img src="images/Line 8.png" alt="" class="img-fluid" />
+            <h3 class="fw-bold mt-3">The judgement behind the method</h3>
+          </div>
+          <div class="col-lg-2"></div>
+          <div class="col-lg-6">
+            <p class="fw-bold">UNDERSTAND</p>
+            <p class="small">
+              We begin by understanding your objectives, the opportunity and the
+              desired outcome.
+            </p>
+            <hr />
+            <p class="fw-bold">ANALYSE</p>
+            <p class="small">
+              We evaluate the commercial, financial, market and strategic
+              considerations.
+            </p>
+            <hr />
+            <p class="fw-bold">STRUCTURE</p>
+            <p class="small">
+              We design an investment structure that aligns capital, ownership,
+              risk, governance and returns.
+            </p>
+            <hr />
+            <p class="fw-bold">EXECUTE</p>
+            <p class="small">
+              We support the implementation of the investment strategy.
+            </p>
+            <hr />
+            <p class="fw-bold">MANAGE</p>
+            <p class="small">
+              We monitor developments, performance and strategic objectives.
+            </p>
+            <hr />
+            <p class="fw-bold">REALISE</p>
+            <p class="small">
+              We support the appropriate exit, realisation or reinvestment
+              strategy.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="footerContainer"></div>
+
+    <script>
+      fetch("navbar.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.querySelector(".navbarContainer").innerHTML = data;
+        });
+    </script>
+    <script>
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.querySelector(".footerContainer").innerHTML = data;
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
